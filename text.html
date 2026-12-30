@@ -1,0 +1,138 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tech With Abi | Blog</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <nav class="navbar">
+            <h2>Tech<span>With Abi.</span></h2>
+
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#blogs">Blogs</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="hero" id="home">
+        <p class="tagline">WELCOME TO MY TECH WORLD</p>
+        <h1>Explore Learn <span>Grow </span></h1>
+        <p>
+            Discover technology, programming tutorials,
+            coding experiences and more.
+        </p>
+        <a href="#blogs" class="btn">Explore Blogs</a>
+    </section>
+
+    <section class="blogs" id="blogs">
+        <h2>Latest Articles</h2>
+        <p class="subtitle">Explore my latest tech stories and tutorials.</p>
+
+        <input
+            type="text"
+            id="searchInput"
+            placeholder="Search articles..."
+        >
+
+        <div class="categories">
+            <button class="filter-btn active" data-category="All">All</button>
+            <button class="filter-btn" data-category="Python">Python</button>
+            <button class="filter-btn" data-category="Web Development">Web Development</button>
+            <button class="filter-btn" data-category="AI">AI</button>
+            <button class="filter-btn" data-category="Cybersecurity">Cybersecurity</button>
+        </div>
+
+        <div class="blog-container" id="blogContainer">
+
+            <article class="blog-card" data-category="Python">
+                <div class="card-image">🐍</div>
+                <div class="card-content">
+                    <span>Python</span>
+                    <h3>Getting Started With Python</h3>
+                    <p>Learn the basics of Python programming and start your coding journey.</p>
+                    <button class="read-btn"
+                    data-title="Getting Started With Python"
+                    data-description="Python is a beginner-friendly programming language. It is widely used in web development, automation, data science and artificial intelligence. Start by learning variables, data types, conditions and loops.">
+                    Read More →
+                    </button>
+                </div>
+            </article>
+
+            <article class="blog-card" data-category="Web Development">
+                <div class="card-image">🌐</div>
+                <div class="card-content">
+                    <span>Web Development</span>
+                    <h3>HTML, CSS and JavaScript</h3>
+                    <p>Understand the three important technologies behind modern websites.</p>
+                    <button class="read-btn"
+                    data-title="HTML, CSS and JavaScript"
+                    data-description="HTML creates the structure of a webpage. CSS controls its appearance, while JavaScript adds interactivity. Together, these technologies help you build interactive websites.">
+                    Read More →
+                    </button>
+                </div>
+            </article>
+
+            <article class="blog-card" data-category="AI">
+                <div class="card-image">🤖</div>
+                <div class="card-content">
+                    <span>AI</span>
+                    <h3>Introduction to Artificial Intelligence</h3>
+                    <p>Discover how artificial intelligence is changing our world.</p>
+                    <button class="read-btn"
+                    data-title="Introduction to Artificial Intelligence"
+                    data-description="Artificial Intelligence is a field of computer science that focuses on creating systems that perform tasks requiring human-like intelligence, such as recognizing patterns, understanding language and making predictions.">
+                    Read More →
+                    </button>
+                </div>
+            </article>
+
+            <article class="blog-card" data-category="Cybersecurity">
+                <div class="card-image">🔐</div>
+                <div class="card-content">
+                    <span>Cybersecurity</span>
+                    <h3>Why Cybersecurity Matters</h3>
+                    <p>Understand the importance of protecting digital information.</p>
+                    <button class="read-btn"
+                    data-title="Why Cybersecurity Matters"
+                    data-description="Cybersecurity protects computers, networks, applications and data from digital threats. It helps individuals and organizations keep their information secure.">
+                    Read More →
+                    </button>
+                </div>
+            </article>
+
+        </div>
+    </section>
+
+    <div class="modal" id="articleModal">
+        <div class="modal-content">
+            <button class="close-btn" id="closeModal">×</button>
+            <h2 id="modalTitle"></h2>
+            <p id="modalDescription"></p>
+        </div>
+    </div>
+
+    <section class="about" id="about">
+        <h2>About Me</h2>
+        <p>
+            Hi! I'm Abi, an IT student passionate about
+            programming, technology, AI and cybersecurity.
+            This blog is where I share my learning journey.
+        </p>
+    </section>
+
+    <footer id="contact">
+        <h2>Let's Connect!</h2>
+        <p>Keep learning. Keep building. Keep growing.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
